@@ -2,6 +2,11 @@
 
 **简体中文** · [繁體中文](docs/readme/zh-TW.md) · [English](docs/readme/en.md) · [日本語](docs/readme/ja.md) · [한국어](docs/readme/ko.md) · [Русский](docs/readme/ru.md) · [Français](docs/readme/fr.md)
 
+> [!IMPORTANT]
+> **停更与迁移提示（2026-11-30）**
+> 本分支（Ryki 版）最初用于补全原片相机反求与切镜多段联合求解功能。目前小二官方上游 [xiaoerofficial021-collab/FlowHMR-Windows](https://github.com/xiaoerofficial021-collab/FlowHMR-Windows) 自 v0.3.7–v0.3.9 起已完整吸收并进一步增强了这两项能力（含空镜背景相机恢复、多人接续与场景对齐、SAM 2.1 人物交叉优化及后续 HaMeR 手部防抖等）。
+> 本仓库即日起**不再继续维护**，仅保留 `ryki-v0.1.0` 作为历史归档。建议直接前往[小二官方最新版下载页](https://github.com/xiaoerofficial021-collab/FlowHMR-Windows/releases/latest)使用官方便携版。已有 Ryki 版用户请将官方包解压至新目录，原有的 `models/` 模型文件可通过界面「导入已解压文件夹…」复用。
+
 **FlowHMR-Windows** 是一款在本机运行的视频动捕软件。导入普通视频后，可以选取一个或多个人物，重建他们的 3D 人体动作，同步预览并导出。动作重建采用 [FlowHMR](https://github.com/flowhmr/flowhmr) 上游模型；本仓库独立维护 Windows 便携版、模型与运行环境管理，以及从选人到导出的桌面工作流。
 
 剪辑视频支持单人跨镜头连接、按需恢复原片相机，以及动作和相机配套导出；界面和 MCP 的使用方法见 [使用指南](docs/multishot.md)、[MCP 说明](docs/mcp.md)。这些功能已在 Windows / NVIDIA CUDA 上验证，CPU、ROCm 和 Intel XPU 路径尚未验证；依赖、已知限制和检查范围见 [验证说明](docs/product-validation.md)。发行包包含哪些功能，以对应版本的发布说明为准。

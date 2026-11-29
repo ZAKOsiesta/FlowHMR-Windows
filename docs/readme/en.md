@@ -2,6 +2,11 @@
 
 [简体中文](../../README.md) · [繁體中文](zh-TW.md) · **English** · [日本語](ja.md) · [한국어](ko.md) · [Русский](ru.md) · [Français](fr.md)
 
+> [!IMPORTANT]
+> **End-of-Maintenance & Migration Notice (2026-11-30)**
+> The Ryki Edition fork was originally created to add source camera recovery and cut-spanning multi-shot joint motion solving. Upstream [xiaoerofficial021-collab/FlowHMR-Windows](https://github.com/xiaoerofficial021-collab/FlowHMR-Windows) (v0.3.7–v0.3.9 and later) has now absorbed and extended both capabilities (including cutaway/background camera recovery, multi-person linking & scene alignment, SAM 2.1 crossing optimization, and HaMeR hand stabilization).
+> This repository is **no longer actively maintained**; `ryki-v0.1.0` remains available for archival reference only. Please migrate to the [latest official upstream release](https://github.com/xiaoerofficial021-collab/FlowHMR-Windows/releases/latest). Existing Ryki users should extract the official package into a fresh folder and reuse existing `models/` via the in-app import option.
+
 **FlowHMR-Windows** is an application for capturing motion from video on your own computer. Import a video, select one or more people, and reconstruct their movements in 3D for synchronized preview and export. It uses the upstream [FlowHMR](https://github.com/flowhmr/flowhmr) model for motion reconstruction. This independently maintained repository provides the portable Windows edition, model and runtime management, and the desktop workflow from person selection through export.
 
 **[Download the portable Windows edition](https://github.com/ZAKOsiesta/FlowHMR-Windows/releases/latest/download/FlowHMR-Ryki-Windows.zip)** · [Release notes](https://github.com/ZAKOsiesta/FlowHMR-Windows/releases/latest) · [FlowHMR paper](https://arxiv.org/abs/2610.03691)
